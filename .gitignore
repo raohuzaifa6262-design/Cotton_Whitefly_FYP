@@ -1,0 +1,38 @@
+# Python environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Tool and test caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+.tmp/
+tmp/
+
+# Local runtime vector DB, extracted dataset working copy, >100MB YOLO backup ZIP, and generated detection previews
+rag/vector_db_restored/
+existing_work/YOLO/extracted/
+existing_work/YOLO/zip_backup/*.zip
+results/detection/*.png
+results/detection/*.jpg
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3 @@
+run_source,device,split,images_evaluated,precision,recall,mAP50,mAP50_95,inference_ms_per_image
+local_best_pt_val,cpu,test/images,142,0.9482,0.99367,0.98369,0.68706,96.803
+colab_epoch50_results_csv,Tesla T4 (Colab),test/images,142,0.94812,0.99367,0.9837,0.68713,

@@ -1,0 +1,36 @@
+{
+  "collection_name": "cotton_knowledge",
+  "collection_count": 7286,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "total_questions": 15,
+  "historical_run_breakdown": {
+    "reported_success": 3,
+    "reported_failed": 12,
+    "all_15_had_retrieved_sources": true,
+    "false_success_count": 1
+  },
+  "restoration_exact_source_order_matches": 15,
+  "retrieval_latency_ms": {
+    "min": 16.14,
+    "mean": 20.71,
+    "max": 34.66
+  },
+  "mean_top5_cosine_distance_across_queries": 0.3298,
+  "corpus_keyword_chunk_counts": {
+    "humidity": 79,
+    "relative humidity": 41,
+    "multan": 230,
+    "temperature": 462
+  },
+  "ground_truth_ir_metrics": {
+    "annotated_questions": 0,
+    "unannotated_questions": 15,
+    "precision_at_5": null,
+    "recall_at_5": null,
+    "mrr_at_5": null,
+    "manual_annotation_required": true,
+    "ground_truth_file": "D:\\Cotton_Whitefly_FYP\\evaluation\\rag\\ground_truth_annotations.csv"
+  },
+  "live_llm_generation_metrics_tested": false,
+  "live_llm_note": "Faithfulness, Answer Correctness, and Citation Accuracy require live LLM generation and human-authored reference answers."
+}

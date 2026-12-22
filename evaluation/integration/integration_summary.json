@@ -1,0 +1,21 @@
+{
+  "total_cases": 19,
+  "passed_cases": 19,
+  "failed_cases": 0,
+  "detection_latency_ms": {
+    "sample_count": 10,
+    "min": 147.05,
+    "mean": 185.24,
+    "p95": 313.69,
+    "max": 313.69,
+    "images_with_detections": 10
+  },
+  "rag_retrieval_latency_ms": {
+    "query_count": 5,
+    "min": 24.8,
+    "mean": 28.54,
+    "max": 36.59
+  },
+  "live_openrouter_llm_tested": false,
+  "live_openrouter_note": "Live OpenRouter API requests were intentionally skipped (no funded key configured)."
+}

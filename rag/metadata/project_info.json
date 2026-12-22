@@ -1,0 +1,7 @@
+{
+    "project": "Cotton Whitefly RAG Advisory",
+    "vector_documents": 7286,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "LLM": "openrouter/free",
+    "backup_date": "2026-12-08T11:56:14.509789"
+}

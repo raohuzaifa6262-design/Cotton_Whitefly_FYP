@@ -1,0 +1,9 @@
+path: D:/Cotton_Whitefly_FYP/existing_work/YOLO/extracted/whitefly_dataset
+
+train: train/images
+val: test/images
+test: test/images
+
+nc: 1
+names:
+  0: whitefly

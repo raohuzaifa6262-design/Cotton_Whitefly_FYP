@@ -1,0 +1,20 @@
+test_type,case_name,http_status,passed,latency_ms,detail
+local_real,health_check,200,True,,docs=7286
+local_real,yolo_detect:16_jpg.rf.ae0c7155c48707f04dad1d32b55c0394.jpg,200,True,313.69,"count=1, max_conf=0.8166"
+local_real,yolo_detect:2014-09-16-13-11-54-004_9310_IJFR_jpg.rf.272878a7e08788aa711086af00e28a7d.jpg,200,True,254.58,"count=1, max_conf=0.7927"
+local_real,yolo_detect:2014-09-16-13-11-54-004_9310_IJFR_jpg.rf.c28302b1461af4bf87a3f1c3ec6ef9f6.jpg,200,True,175.89,"count=1, max_conf=0.8223"
+local_real,yolo_detect:2014-09-16-13-12-29-004_9312_IJFR_jpg.rf.3512d1d01e954f6e7fccc19f464de285.jpg,200,True,149.5,"count=1, max_conf=0.7776"
+local_real,yolo_detect:2014-09-16-13-12-29-004_9312_IJFR_jpg.rf.9b879936fa0557ebb0ed9927a6cd00ab.jpg,200,True,155.08,"count=2, max_conf=0.8204"
+local_real,yolo_detect:2014-09-16-13-18-58-004_9335_IJFR_jpg.rf.0776080f40a4215a70abff8ab99a34cb.jpg,200,True,150.51,"count=1, max_conf=0.7896"
+local_real,yolo_detect:2014-09-16-13-18-58-004_9335_IJFR_jpg.rf.18a1e2b570db34d987bb32360352cc8c.jpg,200,True,147.05,"count=1, max_conf=0.7691"
+local_real,yolo_detect:2014-09-16-13-19-35-004_9342_IJFR_jpg.rf.af395ad17f7aeaa2db9edca787d2305b.jpg,200,True,181.89,"count=1, max_conf=0.7877"
+local_real,yolo_detect:2014-09-16-13-20-32-004_9345_IJFR_jpg.rf.c541786be1b958839ec7dddc5cffbd5f.jpg,200,True,167.16,"count=1, max_conf=0.8008"
+local_real,yolo_detect:2014-09-19-11-55-37-006_0856_IJFR_jpg.rf.28df13510b9761b94d7ce1ceb56cb200.jpg,200,True,157.04,"count=1, max_conf=0.9546"
+local_real,rag_retrieve:What are the symptoms and management p,local,True,36.59,top1=SLW booklet - May 2018.pdf p.15
+local_real,rag_retrieve:How can farmers monitor whitefly popul,local,True,27.61,top1=whitefliesghs.pdf p.4
+local_real,rag_retrieve:What biological control methods are us,local,True,26.53,top1=whitefly-management-guide-for-horticultural-crops.pdf p.2
+local_real,rag_retrieve:What cultural practices help control w,local,True,27.16,top1=9758.pdf p.1
+local_real,rag_retrieve:How does whitefly damage cotton plants,local,True,24.8,top1=DAN84C_Executive_Summary.pdf p.1
+local_real,invalid_image_rejected,400,True,,Uploaded file is not a valid image.
+local_real,missing_openrouter_key_503,503,True,,OPENROUTER_API_KEY is not configured. Set it in .env before calling /api/v1/advisory.
+mocked_llm_with_real_rag,detection_to_advisory_consistency,200,True,28.89,"citations=5, model=mock/integration-check"
